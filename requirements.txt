@@ -1,0 +1,7 @@
+transformers>=5.24.0
+datasets>=5.0.0
+evaluate
+accelerate
+scikit-learn
+numpy
+torch
