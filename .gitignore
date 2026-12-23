@@ -1,0 +1,39 @@
+# Model outputs & Hugging Face checkpoints (~268 MB+ model.safetensors)
+final_model/
+distilbert-imdb/
+test_run/
+runs/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+
+# Datasets & caches (if downloaded locally)
+data/
+cache/
+.cache/
+huggingface/
+
+# Jupyter & Colab
+.ipynb_checkpoints/
+drive/
+sample_data/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.env
+.env.*
+venv/
+.venv/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
